@@ -1,1 +1,2 @@
 create a new file name "b.txt"
+Adding 2nd line.
