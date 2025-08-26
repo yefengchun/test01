@@ -1,1 +1,3 @@
 this is the 1st line in file c.txt
+we add the 2nd line in file c.txt.
+
